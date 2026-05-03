@@ -1,65 +1,159 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { SectionHeading } from "./About";
-import { Briefcase, Heart, Users } from "lucide-react";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+  type CarouselApi,
+} from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
+import { useState } from "react";
+import father from "@/assets/father.jpg";
+import mother from "@/assets/mother.jpg";
+import sister from "@/assets/sister.jpg";
+import self from "@/assets/profile.jpg";
 
-const cards = [
+const members = [
   {
-    icon: Heart,
     title: "Father",
     name: "Ramchandra Patil",
-    detail: "Retired School Principal · A man of patience and quiet wisdom.",
+    image: father,
+    detail:
+      "Retired School Principal with 35+ years in education. A man of patience, discipline, and quiet wisdom who shaped our values.",
+    tags: ["Educator", "Reader", "Gardener"],
   },
   {
-    icon: Heart,
     title: "Mother",
     name: "Sangita Patil",
-    detail: "Homemaker & classical singer · The soul of our home.",
+    image: mother,
+    detail:
+      "Homemaker and trained Hindustani classical vocalist. The soul of our home — her warmth and music fill every room.",
+    tags: ["Homemaker", "Vocalist", "Cook"],
   },
   {
-    icon: Users,
-    title: "Sister",
-    name: "Priya Patil",
-    detail: "Architect, married & based in Bengaluru.",
+    title: "Elder Sister",
+    name: "Rutuja Patil",
+    image: sister,
+    detail:
+      "Married to Ranjit Patil. Grounded, warm, and the family's anchor — always the first to listen and the last to judge.",
+    tags: ["Anchor", "Mentor"],
   },
   {
-    icon: Briefcase,
-    title: "Family Values",
-    name: "Rooted & Modern",
-    detail: "Traditional at heart, progressive in outlook.",
+    title: "Brother-in-law",
+    name: "Ranjit Patil",
+    image: father,
+    detail:
+      "Husband of Rutuja. A thoughtful, kind soul who brought a steady calm into our family circle.",
+    tags: ["Thoughtful", "Steady"],
+  },
+  {
+    title: "Younger Sister",
+    name: "Shweta Mane",
+    image: mother,
+    detail:
+      "Married to Jaydeep Mane. Creative, lively, and full of laughter — the spark that keeps every gathering alive.",
+    tags: ["Creative", "Lively"],
+  },
+  {
+    title: "Brother-in-law",
+    name: "Jaydeep Mane",
+    image: self,
+    detail:
+      "Husband of Shweta. A dependable, warm-hearted person we are proud to call family.",
+    tags: ["Dependable", "Warm"],
   },
 ];
 
 export function Family() {
+  const [api, setApi] = useState<CarouselApi | null>(null);
+  const [current, setCurrent] = useState(0);
+
+  useEffect(() => {
+    if (!api) return;
+    setCurrent(api.selectedScrollSnap());
+    api.on("select", () => setCurrent(api.selectedScrollSnap()));
+  }, [api]);
+
   return (
     <section id="family" className="py-28 px-6 bg-secondary/40">
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto max-w-5xl">
         <SectionHeading eyebrow="02 — My People" title="Family Overview" />
         <p className="mt-8 text-center max-w-2xl mx-auto text-muted-foreground leading-relaxed">
-          Ours is a small, warm family that has always believed in togetherness, honest
-          conversations, and celebrating the little things.
+          A small, warm family that believes in togetherness, honest conversations,
+          and celebrating the little things.
         </p>
-        <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {cards.map((c, i) => (
-            <motion.div
-              key={c.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="group rounded-3xl bg-card border border-border p-7 shadow-soft hover:shadow-elegant hover:-translate-y-1 transition-all"
-            >
-              <div className="w-12 h-12 rounded-2xl bg-gradient-gold/20 grid place-items-center mb-5">
-                <c.icon className="w-5 h-5 text-gold" />
-              </div>
-              <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground">
-                {c.title}
-              </p>
-              <h3 className="mt-2 font-display text-xl">{c.name}</h3>
-              <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                {c.detail}
-              </p>
-            </motion.div>
-          ))}
+
+        <div className="mt-16 px-2 sm:px-10">
+          <Carousel
+            setApi={setApi}
+            opts={{ loop: true, align: "center" }}
+            plugins={[Autoplay({ delay: 4500, stopOnInteraction: true })]}
+          >
+            <CarouselContent>
+              {members.map((m, i) => (
+                <CarouselItem key={i}>
+                  <motion.article
+                    initial={{ opacity: 0, y: 16 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5 }}
+                    className="grid md:grid-cols-2 gap-0 rounded-3xl bg-card border border-border shadow-soft overflow-hidden"
+                  >
+                    <div className="relative aspect-[4/5] md:aspect-auto md:min-h-[420px] overflow-hidden">
+                      <img
+                        src={m.image}
+                        alt={m.name}
+                        loading="lazy"
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-foreground/30 via-transparent to-transparent md:hidden" />
+                    </div>
+
+                    <div className="p-8 md:p-12 flex flex-col justify-center">
+                      <span className="text-xs tracking-[0.25em] uppercase text-gold">
+                        {m.title}
+                      </span>
+                      <h3 className="mt-3 font-display text-3xl md:text-4xl">
+                        {m.name}
+                      </h3>
+                      <span className="block w-12 h-px bg-gold my-5" />
+                      <p className="text-muted-foreground leading-relaxed">
+                        {m.detail}
+                      </p>
+                      <div className="mt-6 flex flex-wrap gap-2">
+                        {m.tags.map((t) => (
+                          <span
+                            key={t}
+                            className="text-[11px] tracking-wider uppercase px-3 py-1 rounded-full border border-gold/30 text-gold/90 bg-gold/5"
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </motion.article>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious className="hidden sm:flex -left-4 md:-left-12 border-gold/30 text-gold hover:bg-gold/10" />
+            <CarouselNext className="hidden sm:flex -right-4 md:-right-12 border-gold/30 text-gold hover:bg-gold/10" />
+          </Carousel>
+
+          <div className="mt-8 flex justify-center gap-2">
+            {members.map((_, i) => (
+              <button
+                key={i}
+                aria-label={`Go to slide ${i + 1}`}
+                onClick={() => api?.scrollTo(i)}
+                className={`h-1.5 rounded-full transition-all ${
+                  current === i ? "w-8 bg-gold" : "w-2 bg-gold/30"
+                }`}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>
