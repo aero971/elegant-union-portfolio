@@ -1,26 +1,43 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/biodata/Navbar";
+import { Hero } from "@/components/biodata/Hero";
+import { About } from "@/components/biodata/About";
+import { Family } from "@/components/biodata/Family";
+import { FamilyTree } from "@/components/biodata/FamilyTree";
+import { Career } from "@/components/biodata/Career";
+import { Lifestyle } from "@/components/biodata/Lifestyle";
+import { Contact } from "@/components/biodata/Contact";
 
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Aarav Patil — Marriage Biodata" },
+      {
+        name: "description",
+        content:
+          "An elegant marriage biodata for Aarav Patil — about, family, career and contact.",
+      },
+      { property: "og:title", content: "Aarav Patil — Marriage Biodata" },
+      {
+        property: "og:description",
+        content: "Modern, elegant matrimonial biodata.",
+      },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
-
 function Index() {
-  return <PlaceholderIndex />;
+  return (
+    <main className="bg-background text-foreground">
+      <Navbar />
+      <Hero />
+      <About />
+      <Family />
+      <FamilyTree />
+      <Career />
+      <Lifestyle />
+      <Contact />
+    </main>
+  );
 }
