@@ -33,20 +33,54 @@ const parents: Member[] = [
   },
 ];
 
-const children: Member[] = [
+type Node =
+  | { kind: "single"; member: Member }
+  | { kind: "pair"; left: Member; right: Member };
+
+const childrenRow: Node[] = [
   {
-    id: "self",
-    name: "Aarav Patil",
-    role: "Self",
-    image: self,
-    intro: "Software engineer based in Pune. Curious, grounded, and family-oriented.",
+    kind: "pair",
+    left: {
+      id: "rutuja",
+      name: "Rutuja Patil",
+      role: "Elder Sister",
+      image: sister,
+      intro: "Elder sister, married to Ranjit Patil. Warm, grounded, and the family's anchor.",
+    },
+    right: {
+      id: "ranjit",
+      name: "Ranjit Patil",
+      role: "Brother-in-law",
+      image: father,
+      intro: "Husband of Rutuja. A thoughtful, kind soul and a wonderful addition to our family.",
+    },
   },
   {
-    id: "sister",
-    name: "Priya Patil",
-    role: "Elder Sister",
-    image: sister,
-    intro: "Architect in Bengaluru, married to Rohan. Travel enthusiast and amateur potter.",
+    kind: "single",
+    member: {
+      id: "self",
+      name: "Aarav Patil",
+      role: "Self",
+      image: self,
+      intro: "Software engineer based in Pune. Curious, grounded, and family-oriented.",
+    },
+  },
+  {
+    kind: "pair",
+    left: {
+      id: "shweta",
+      name: "Shweta Mane",
+      role: "Younger Sister",
+      image: mother,
+      intro: "Younger sister, married to Jaydeep Mane. Creative, lively, and full of laughter.",
+    },
+    right: {
+      id: "jaydeep",
+      name: "Jaydeep Mane",
+      role: "Brother-in-law",
+      image: father,
+      intro: "Husband of Shweta. A dependable, warm-hearted person we are proud to call family.",
+    },
   },
 ];
 
@@ -72,26 +106,39 @@ export function FamilyTree() {
             />
           </div>
 
-          {/* Connector */}
+          {/* Vertical connector */}
           <svg
             className="mx-auto block my-2"
             width="2"
-            height="80"
-            viewBox="0 0 2 80"
+            height="60"
+            viewBox="0 0 2 60"
             fill="none"
             aria-hidden
           >
-            <line x1="1" y1="0" x2="1" y2="80" stroke="var(--gold)" strokeDasharray="4 4" />
+            <line x1="1" y1="0" x2="1" y2="60" stroke="var(--gold)" strokeDasharray="4 4" />
           </svg>
 
-          {/* Horizontal line for children */}
-          <div className="relative max-w-2xl mx-auto">
-            <div className="absolute top-0 left-1/4 right-1/4 h-px bg-gold/50" />
-            <div className="grid grid-cols-2 gap-8 pt-10">
-              {children.map((c) => (
-                <div key={c.id} className="flex flex-col items-center">
-                  <span className="block w-px h-10 bg-gold/50 -mt-10 mb-2" />
-                  <NodeCard member={c} active={active?.id === c.id} onSelect={setActive} />
+          {/* Children row */}
+          <div className="relative">
+            <div className="absolute top-0 left-[16%] right-[16%] h-px bg-gold/50" />
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pt-10">
+              {childrenRow.map((node, i) => (
+                <div key={i} className="flex flex-col items-center">
+                  <span className="hidden md:block w-px h-10 bg-gold/50 -mt-10 mb-2" />
+                  {node.kind === "single" ? (
+                    <NodeCard
+                      member={node.member}
+                      active={active?.id === node.member.id}
+                      onSelect={setActive}
+                    />
+                  ) : (
+                    <PairCard
+                      left={node.left}
+                      right={node.right}
+                      onSelect={setActive}
+                      activeId={active?.id}
+                    />
+                  )}
                 </div>
               ))}
             </div>
@@ -158,7 +205,7 @@ function PairCard({
   activeId?: string;
 }) {
   return (
-    <div className="inline-flex items-center gap-3 rounded-full bg-card border border-border p-2 shadow-soft">
+    <div className="inline-flex items-center gap-2 rounded-full bg-card border border-border p-2 shadow-soft">
       <NodeCard member={left} active={activeId === left.id} onSelect={onSelect} compact />
       <span className="text-gold text-xl px-1">∞</span>
       <NodeCard member={right} active={activeId === right.id} onSelect={onSelect} compact />
@@ -184,11 +231,13 @@ function NodeCard({
         compact ? "" : "bg-card border border-border shadow-soft hover:shadow-elegant"
       } ${active ? "ring-2 ring-gold" : "hover:ring-1 hover:ring-gold/40"}`}
     >
-      <span className="block w-12 h-12 rounded-full overflow-hidden ring-1 ring-gold/30">
+      <span className="block w-12 h-12 rounded-full overflow-hidden ring-1 ring-gold/30 shrink-0">
         <img src={member.image} alt={member.name} className="w-full h-full object-cover" />
       </span>
       <span className="text-left">
-        <span className="block text-sm font-medium leading-tight">{member.name}</span>
+        <span className="block text-sm font-medium leading-tight whitespace-nowrap">
+          {member.name}
+        </span>
         <span className="block text-[11px] uppercase tracking-wider text-muted-foreground">
           {member.role}
         </span>

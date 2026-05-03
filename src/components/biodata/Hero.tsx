@@ -14,6 +14,47 @@ export function Hero() {
         aria-hidden
         className="absolute inset-0 w-full h-full object-cover opacity-25 pointer-events-none"
       />
+
+      {/* Minimal dynamic graphics */}
+      <motion.div
+        aria-hidden
+        className="absolute -top-24 -left-24 w-[28rem] h-[28rem] rounded-full bg-gradient-gold opacity-20 blur-3xl pointer-events-none"
+        animate={{ x: [0, 40, 0], y: [0, 20, 0] }}
+        transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
+      />
+      <motion.div
+        aria-hidden
+        className="absolute -bottom-32 -right-20 w-[32rem] h-[32rem] rounded-full bg-gradient-cream opacity-40 blur-3xl pointer-events-none"
+        animate={{ x: [0, -30, 0], y: [0, -25, 0] }}
+        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
+      />
+      <svg
+        aria-hidden
+        className="absolute inset-0 w-full h-full pointer-events-none opacity-40"
+      >
+        <defs>
+          <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="1" fill="var(--gold)" opacity="0.25" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#dots)" />
+      </svg>
+      <motion.span
+        aria-hidden
+        className="absolute top-24 right-[18%] text-gold/40 text-2xl"
+        animate={{ y: [0, -10, 0], rotate: [0, 8, 0] }}
+        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+      >
+        ✦
+      </motion.span>
+      <motion.span
+        aria-hidden
+        className="absolute bottom-32 left-[12%] text-gold/40 text-xl"
+        animate={{ y: [0, 12, 0], rotate: [0, -10, 0] }}
+        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
+      >
+        ✦
+      </motion.span>
       <div className="relative mx-auto max-w-6xl px-6 py-32 grid md:grid-cols-2 gap-12 items-center">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
