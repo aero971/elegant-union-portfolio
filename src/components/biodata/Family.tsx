@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import { useState } from "react";
+import { Users } from "lucide-react";
 import father from "@/assets/father.jpg";
 import mother from "@/assets/mother.jpg";
 import sister from "@/assets/sister.jpg";
@@ -93,7 +94,56 @@ export function Family() {
             plugins={[Autoplay({ delay: 4500, stopOnInteraction: true })]}
           >
             <CarouselContent>
-              {members.map((m, i) => (
+              {[...members, null].map((m, i) => (
+                m === null ? (
+                  <CarouselItem key="relatives">
+                    <motion.article
+                      initial={{ opacity: 0, y: 16 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5 }}
+                      className="rounded-3xl bg-card border border-border shadow-soft overflow-hidden p-8 md:p-12"
+                    >
+                      <div className="flex items-center gap-4 mb-6">
+                        <div className="w-12 h-12 rounded-2xl bg-gradient-gold/20 grid place-items-center">
+                          <Users className="w-5 h-5 text-gold" />
+                        </div>
+                        <div>
+                          <span className="text-xs tracking-[0.25em] uppercase text-gold">
+                            Extended Family
+                          </span>
+                          <h3 className="font-display text-2xl md:text-3xl">
+                            Other Relatives
+                          </h3>
+                        </div>
+                      </div>
+                      <span className="block w-12 h-px bg-gold mb-6" />
+                      <ul className="grid sm:grid-cols-2 gap-x-10 gap-y-3">
+                        {[
+                          { surname: "Mane", place: "Peth Vadgoan" },
+                          { surname: "Patil", place: "Kolhapur" },
+                          { surname: "Jadhav", place: "Sangli" },
+                          { surname: "Deshmukh", place: "Satara" },
+                          { surname: "Shinde", place: "Pune" },
+                          { surname: "Pawar", place: "Karad" },
+                          { surname: "Kadam", place: "Ichalkaranji" },
+                          { surname: "More", place: "Miraj" },
+                        ].map((r) => (
+                          <li
+                            key={r.surname + r.place}
+                            className="flex items-baseline justify-between gap-3 py-2 border-b border-dashed border-border/70"
+                          >
+                            <span className="font-medium">{r.surname}</span>
+                            <span className="flex-1 mx-2 border-b border-dotted border-gold/30 translate-y-[-4px]" />
+                            <span className="text-sm text-muted-foreground tracking-wide">
+                              {r.place}
+                            </span>
+                          </li>
+                        ))}
+                      </ul>
+                    </motion.article>
+                  </CarouselItem>
+                ) : (
                 <CarouselItem key={i}>
                   <motion.article
                     initial={{ opacity: 0, y: 16 }}
@@ -136,6 +186,7 @@ export function Family() {
                     </div>
                   </motion.article>
                 </CarouselItem>
+                )
               ))}
             </CarouselContent>
             <CarouselPrevious className="hidden sm:flex -left-4 md:-left-12 border-gold/30 text-gold hover:bg-gold/10" />
@@ -143,7 +194,7 @@ export function Family() {
           </Carousel>
 
           <div className="mt-8 flex justify-center gap-2">
-            {members.map((_, i) => (
+            {[...members, null].map((_, i) => (
               <button
                 key={i}
                 aria-label={`Go to slide ${i + 1}`}
