@@ -186,6 +186,7 @@ export function Family() {
                     </div>
                   </motion.article>
                 </CarouselItem>
+                )
               ))}
             </CarouselContent>
             <CarouselPrevious className="hidden sm:flex -left-4 md:-left-12 border-gold/30 text-gold hover:bg-gold/10" />
@@ -193,7 +194,7 @@ export function Family() {
           </Carousel>
 
           <div className="mt-8 flex justify-center gap-2">
-            {members.map((_, i) => (
+            {[...members, null].map((_, i) => (
               <button
                 key={i}
                 aria-label={`Go to slide ${i + 1}`}
