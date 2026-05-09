@@ -111,11 +111,11 @@ export function FamilyTree() {
 
           {/* Children row */}
           <div className="relative">
-            <div className="hidden md:block absolute top-0 left-[16%] right-[16%] h-px bg-gold/50" />
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10 pt-0 md:pt-10">
+            <div className="hidden lg:block absolute top-0 left-[16%] right-[16%] h-px bg-gold/50" />
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-10 pt-0 lg:pt-10">
               {childrenRow.map((node, i) => (
                 <div key={i} className="flex flex-col items-center">
-                  <span className="hidden md:block w-px h-10 bg-gold/50 -mt-10 mb-2" />
+                  <span className="hidden lg:block w-px h-10 bg-gold/50 -mt-10 mb-2" />
                   {node.kind === "single" ? (
                     <NodeCard
                       member={node.member}
