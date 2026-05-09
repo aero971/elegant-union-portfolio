@@ -17,45 +17,31 @@ export function About() {
     <section id="about" className="py-28 px-6">
       <div className="mx-auto max-w-5xl">
         <SectionHeading eyebrow="01 — Introduction" title="About Me" />
-        <div className="mt-16 grid md:grid-cols-5 gap-10">
+        <div className="mt-16 mx-auto max-w-3xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="md:col-span-2"
           >
-            <div className="rounded-3xl bg-card border border-border p-8 shadow-soft">
-              <h3 className="font-display text-2xl mb-6">Personal Details</h3>
-              <dl className="divide-y divide-border">
+            <div className="rounded-3xl bg-card border border-border p-6 sm:p-8 shadow-soft">
+              <h3 className="font-display text-2xl mb-6 text-center">Personal Details</h3>
+              <ul className="space-y-4">
                 {details.map((d) => (
-                  <div key={d.label} className="flex justify-between py-3 text-sm">
-                    <dt className="text-muted-foreground">{d.label}</dt>
-                    <dd className="font-medium">{d.value}</dd>
-                  </div>
+                  <li
+                    key={d.label}
+                    className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-6 pb-4 border-b border-border last:border-0 last:pb-0"
+                  >
+                    <span className="text-xs sm:text-sm tracking-[0.15em] uppercase text-gold/90 sm:w-40 shrink-0">
+                      {d.label}
+                    </span>
+                    <span className="text-sm sm:text-base font-medium text-foreground sm:text-right break-words">
+                      {d.value}
+                    </span>
+                  </li>
                 ))}
-              </dl>
+              </ul>
             </div>
-          </motion.div>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="md:col-span-3 space-y-6 leading-relaxed text-foreground/85"
-          >
-            <p className="font-display text-3xl text-foreground">
-              "Looking for someone to share life's little moments with."
-            </p>
-            <p>
-              I enjoy the simple things in life: travelling, movies, cricket, gaming,
-              laughter, and spending meaningful time with people close to me. To me, a
-              relationship should feel supportive, comfortable, and emotionally safe.
-            </p>
-            <p>
-              I'm looking for someone understanding, caring, calm by nature, and ready
-              to build a life filled with trust, warmth, and togetherness.
-            </p>
           </motion.div>
         </div>
       </div>
