@@ -103,14 +103,14 @@ export function Hero() {
           <div className="relative w-60 h-80 sm:w-72 sm:h-96 md:w-80 md:h-[28rem] rounded-[2rem] overflow-hidden shadow-elegant ring-1 ring-gold/30">
             <img
               src={profile}
-              alt="Aarav Patil"
+              alt="Rushikesh Patil"
               width={1024}
               height={1280}
               className="w-full h-full object-cover"
             />
           </div>
           <div className="absolute -bottom-4 -left-4 bg-card px-5 py-3 rounded-full shadow-soft border border-border text-xs tracking-wide">
-            <span className="text-gold">●</span> Pune · Est. 1996
+            <span className="text-gold">●</span> Pune · Est. 1998
           </div>
         </motion.div>
       </div>
