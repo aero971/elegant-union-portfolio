@@ -4,28 +4,22 @@ import { SectionHeading } from "./About";
 const items = [
   {
     year: "2024 — Present",
-    title: "Senior Software Engineer",
-    place: "Atlas Cloud, Pune",
-    note: "Leading the platform team, building distributed systems for enterprise customers.",
+    title: "Software Engineer",
+    place: "Lenze Mechatronics (R&D / SDC), Pune",
+    note: "Working on R&D and software development for industrial automation systems.",
     current: true,
   },
   {
-    year: "2020 — 2024",
-    title: "Software Engineer",
-    place: "Northwind Labs, Bengaluru",
-    note: "Shipped a payments product from zero to 1M+ users. Promoted twice.",
+    year: "2021 — 2023",
+    title: "Master of Computer Application (MCA)",
+    place: "Chh. Shahu Institute of Business Education and Research, Kolhapur",
+    note: "Postgraduate studies in computer applications.",
   },
   {
-    year: "2018 — 2020",
-    title: "M.Tech, Computer Science",
-    place: "IIT Bombay",
-    note: "Specialised in distributed systems. Graduated with distinction.",
-  },
-  {
-    year: "2014 — 2018",
-    title: "B.E. Information Technology",
-    place: "COEP Pune",
-    note: "Class representative, robotics club lead.",
+    year: "2017 — 2020",
+    title: "Bachelor of Science (Statistics)",
+    place: "Doodhsakhar Mahavidyalaya, Bidri",
+    note: "Undergraduate degree with specialisation in Statistics.",
   },
 ];
 
