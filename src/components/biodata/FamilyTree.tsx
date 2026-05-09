@@ -111,11 +111,11 @@ export function FamilyTree() {
 
           {/* Children row */}
           <div className="relative">
-            <div className="hidden md:block absolute top-0 left-[16%] right-[16%] h-px bg-gold/50" />
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10 pt-0 md:pt-10">
+            <div className="hidden lg:block absolute top-0 left-[16%] right-[16%] h-px bg-gold/50" />
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-10 pt-0 lg:pt-10">
               {childrenRow.map((node, i) => (
                 <div key={i} className="flex flex-col items-center">
-                  <span className="hidden md:block w-px h-10 bg-gold/50 -mt-10 mb-2" />
+                  <span className="hidden lg:block w-px h-10 bg-gold/50 -mt-10 mb-2" />
                   {node.kind === "single" ? (
                     <NodeCard
                       member={node.member}
@@ -196,7 +196,7 @@ function PairCard({
   activeId?: string;
 }) {
   return (
-    <div className="flex flex-col sm:inline-flex sm:flex-row items-stretch sm:items-center gap-2 rounded-3xl sm:rounded-full bg-card border border-border p-3 sm:p-2 shadow-soft w-full sm:w-auto max-w-md mx-auto">
+    <div className="flex flex-col items-stretch gap-2 rounded-3xl bg-card border border-border p-3 shadow-soft w-full max-w-sm mx-auto">
       <NodeCard member={left} active={activeId === left.id} onSelect={onSelect} compact />
       <span className="text-gold text-xl text-center sm:px-1 select-none">∞</span>
       <NodeCard member={right} active={activeId === right.id} onSelect={onSelect} compact />
