@@ -196,9 +196,9 @@ function PairCard({
   activeId?: string;
 }) {
   return (
-    <div className="inline-flex items-center gap-2 rounded-full bg-card border border-border p-2 shadow-soft">
+    <div className="flex flex-col sm:inline-flex sm:flex-row items-stretch sm:items-center gap-2 rounded-3xl sm:rounded-full bg-card border border-border p-3 sm:p-2 shadow-soft w-full sm:w-auto max-w-md mx-auto">
       <NodeCard member={left} active={activeId === left.id} onSelect={onSelect} compact />
-      <span className="text-gold text-xl px-1">∞</span>
+      <span className="text-gold text-xl text-center sm:px-1 select-none">∞</span>
       <NodeCard member={right} active={activeId === right.id} onSelect={onSelect} compact />
     </div>
   );
@@ -218,18 +218,18 @@ function NodeCard({
   return (
     <button
       onClick={() => onSelect(member)}
-      className={`group flex items-center gap-3 rounded-full pl-1 pr-4 py-1 transition-all ${
+      className={`group flex items-center gap-3 rounded-2xl sm:rounded-full pl-1 pr-3 sm:pr-4 py-1 transition-all min-w-0 flex-1 sm:flex-none ${
         compact ? "" : "bg-card border border-border shadow-soft hover:shadow-elegant"
       } ${active ? "ring-2 ring-gold" : "hover:ring-1 hover:ring-gold/40"}`}
     >
-      <span className="block w-12 h-12 rounded-full overflow-hidden ring-1 ring-gold/30 shrink-0">
+      <span className="block w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden ring-1 ring-gold/30 shrink-0">
         <img src={member.image} alt={member.name} className="w-full h-full object-cover" />
       </span>
-      <span className="text-left">
-        <span className="block text-sm font-medium leading-tight whitespace-nowrap">
+      <span className="text-left min-w-0 flex-1">
+        <span className="block text-sm font-medium leading-tight truncate">
           {member.name}
         </span>
-        <span className="block text-[11px] uppercase tracking-wider text-muted-foreground">
+        <span className="block text-[10px] sm:text-[11px] uppercase tracking-wider text-muted-foreground truncate">
           {member.role}
         </span>
       </span>
