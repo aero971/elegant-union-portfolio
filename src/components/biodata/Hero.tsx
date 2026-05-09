@@ -55,11 +55,12 @@ export function Hero() {
       >
         ✦
       </motion.span>
-      <div className="relative mx-auto max-w-6xl px-6 py-32 grid md:grid-cols-2 gap-12 items-center">
+      <div className="relative mx-auto max-w-6xl px-6 pt-24 pb-16 md:py-32 grid md:grid-cols-2 gap-10 md:gap-12 items-center">
         <motion.div
           initial={{ opacity: 0, x: -30 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
+          className="order-2 md:order-1"
         >
           <span className="divider-gold text-xs tracking-[0.3em] uppercase text-gold">
             Marriage Biodata
@@ -96,10 +97,10 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, delay: 0.2 }}
-          className="relative mx-auto"
+          className="relative mx-auto order-1 md:order-2"
         >
           <div className="absolute -inset-4 rounded-[2rem] bg-gradient-gold opacity-20 blur-2xl" />
-          <div className="relative w-72 h-96 md:w-80 md:h-[28rem] rounded-[2rem] overflow-hidden shadow-elegant ring-1 ring-gold/30">
+          <div className="relative w-60 h-80 sm:w-72 sm:h-96 md:w-80 md:h-[28rem] rounded-[2rem] overflow-hidden shadow-elegant ring-1 ring-gold/30">
             <img
               src={profile}
               alt="Aarav Patil"
