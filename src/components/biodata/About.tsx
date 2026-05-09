@@ -1,11 +1,14 @@
 import { motion } from "framer-motion";
 
 const details = [
-  { label: "Age", value: "29 yrs" },
+  { label: "Full Name", value: "Rushikesh Ramchandra Patil" },
+  { label: "Date of Birth", value: "28 Nov 1998, 4:20 AM" },
+  { label: "Birth Place", value: "Peth Vadgaon" },
+  { label: "Age", value: "27 yrs" },
   { label: "Height", value: "5'11\"" },
-  { label: "Profession", value: "Software Engineer" },
+  { label: "Profession", value: "Software Engineer, Lenze Mechatronics (R&D / SDC), Pune" },
   { label: "Location", value: "Pune, India" },
-  { label: "Religion", value: "Hindu · Maratha" },
+  { label: "Religion", value: "Hindu · 96 Kuli Maratha (Kul: More)" },
   { label: "Languages", value: "Marathi, Hindi, English" },
 ];
 
@@ -42,18 +45,16 @@ export function About() {
             className="md:col-span-3 space-y-6 leading-relaxed text-foreground/85"
           >
             <p className="font-display text-3xl text-foreground">
-              "Looking for a partner who values quiet moments as much as grand adventures."
+              "Looking for someone to share life's little moments with."
             </p>
             <p>
-              I grew up in a close-knit family in Maharashtra, learning early that the
-              best memories are made around shared meals and long conversations. I work
-              as a software engineer, but my real love is in the hours between — long
-              cycle rides, library afternoons, and learning to cook one new dish a month.
+              I enjoy the simple things in life: travelling, movies, cricket, gaming,
+              laughter, and spending meaningful time with people close to me. To me, a
+              relationship should feel supportive, comfortable, and emotionally safe.
             </p>
             <p>
-              I believe in a partnership built on respect, honesty, and a shared sense of
-              humour. Family means everything to me, and I hope to build a home that's
-              warm, calm, and a little bit playful.
+              I'm looking for someone understanding, caring, calm by nature, and ready
+              to build a life filled with trust, warmth, and togetherness.
             </p>
           </motion.div>
         </div>
