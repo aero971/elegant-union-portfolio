@@ -4,12 +4,12 @@ const details = [
   { label: "Full Name", value: "Rushikesh Ramchandra Patil" },
   { label: "Date of Birth", value: "28 Nov 1998, 4:20 AM" },
   { label: "Birth Place", value: "Peth Vadgaon" },
-  { label: "Age", value: "27 yrs" },
+  { label: "Rashi", value: "Kumbh" },
   { label: "Height", value: "5'11\"" },
+  { label: "Blood Group", value: "AB+" },
   { label: "Profession", value: "Software Engineer, Lenze Mechatronics (R&D / SDC), Pune" },
   { label: "Location", value: "Pune, India" },
   { label: "Religion", value: "Hindu · 96 Kuli Maratha (Kul: More)" },
-  { label: "Languages", value: "Marathi, Hindi, English" },
 ];
 
 export function About() {
