@@ -33,9 +33,9 @@ function Index() {
       <Navbar />
       <Hero />
       <About />
+      <Career />
       <FamilyTree />
       <Family />
-      <Career />
       <Lifestyle />
       <Contact />
     </main>
