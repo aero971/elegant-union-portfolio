@@ -66,11 +66,11 @@ export function Hero() {
             Marriage Biodata
           </span>
           <h1 className="mt-6 font-display text-5xl md:text-7xl leading-[1.05]">
-            Aarav <br /> <span className="italic text-gold">Patil</span>
+            Rushikesh <br /> <span className="italic text-gold">Patil</span>
           </h1>
           <p className="mt-6 max-w-md text-muted-foreground leading-relaxed">
-            A grounded soul with a curious mind — seeking a life partner to share
-            warmth, laughter, and quiet mornings with.
+            Looking for someone to share life's little moments with — travel,
+            movies, cricket, and warm evenings together.
           </p>
           <div className="mt-10 flex items-center gap-4">
             <button
