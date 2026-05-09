@@ -42,25 +42,6 @@ export function Lifestyle() {
           </div>
         </div>
 
-        <div className="mt-20">
-          <h3 className="font-display text-2xl mb-6 text-center">Values</h3>
-          <div className="grid md:grid-cols-3 gap-6">
-            {values.map((v, i) => (
-              <motion.div
-                key={v.title}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: i * 0.08 }}
-                className="rounded-3xl bg-gradient-cream border border-border p-7 shadow-soft"
-              >
-                <v.icon className="w-6 h-6 text-gold mb-4" />
-                <h4 className="font-display text-xl">{v.title}</h4>
-                <p className="mt-2 text-sm text-muted-foreground">{v.note}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );
