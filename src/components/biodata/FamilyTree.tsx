@@ -95,7 +95,7 @@ export function FamilyTree() {
           Tap any member to learn more about them.
         </p>
 
-        <div className="mt-20 relative">
+        <div className="mt-16 md:mt-20 relative">
           {/* Parents pair */}
           <div className="flex justify-center">
             <PairCard
@@ -107,21 +107,12 @@ export function FamilyTree() {
           </div>
 
           {/* Vertical connector */}
-          <svg
-            className="mx-auto block my-2"
-            width="2"
-            height="60"
-            viewBox="0 0 2 60"
-            fill="none"
-            aria-hidden
-          >
-            <line x1="1" y1="0" x2="1" y2="60" stroke="var(--gold)" strokeDasharray="4 4" />
-          </svg>
+          <div className="mx-auto my-4 w-px h-10 bg-gold/40" aria-hidden />
 
           {/* Children row */}
           <div className="relative">
-            <div className="absolute top-0 left-[16%] right-[16%] h-px bg-gold/50" />
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-10 pt-10">
+            <div className="hidden md:block absolute top-0 left-[16%] right-[16%] h-px bg-gold/50" />
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10 pt-0 md:pt-10">
               {childrenRow.map((node, i) => (
                 <div key={i} className="flex flex-col items-center">
                   <span className="hidden md:block w-px h-10 bg-gold/50 -mt-10 mb-2" />
@@ -205,9 +196,9 @@ function PairCard({
   activeId?: string;
 }) {
   return (
-    <div className="inline-flex items-center gap-2 rounded-full bg-card border border-border p-2 shadow-soft">
+    <div className="flex flex-col sm:inline-flex sm:flex-row items-stretch sm:items-center gap-2 rounded-3xl sm:rounded-full bg-card border border-border p-3 sm:p-2 shadow-soft w-full sm:w-auto max-w-md mx-auto">
       <NodeCard member={left} active={activeId === left.id} onSelect={onSelect} compact />
-      <span className="text-gold text-xl px-1">∞</span>
+      <span className="text-gold text-xl text-center sm:px-1 select-none">∞</span>
       <NodeCard member={right} active={activeId === right.id} onSelect={onSelect} compact />
     </div>
   );
@@ -227,18 +218,18 @@ function NodeCard({
   return (
     <button
       onClick={() => onSelect(member)}
-      className={`group flex items-center gap-3 rounded-full pl-1 pr-4 py-1 transition-all ${
+      className={`group flex items-center gap-3 rounded-2xl sm:rounded-full pl-1 pr-3 sm:pr-4 py-1 transition-all min-w-0 flex-1 sm:flex-none ${
         compact ? "" : "bg-card border border-border shadow-soft hover:shadow-elegant"
       } ${active ? "ring-2 ring-gold" : "hover:ring-1 hover:ring-gold/40"}`}
     >
-      <span className="block w-12 h-12 rounded-full overflow-hidden ring-1 ring-gold/30 shrink-0">
+      <span className="block w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden ring-1 ring-gold/30 shrink-0">
         <img src={member.image} alt={member.name} className="w-full h-full object-cover" />
       </span>
-      <span className="text-left">
-        <span className="block text-sm font-medium leading-tight whitespace-nowrap">
+      <span className="text-left min-w-0 flex-1">
+        <span className="block text-sm font-medium leading-tight truncate">
           {member.name}
         </span>
-        <span className="block text-[11px] uppercase tracking-wider text-muted-foreground">
+        <span className="block text-[10px] sm:text-[11px] uppercase tracking-wider text-muted-foreground truncate">
           {member.role}
         </span>
       </span>

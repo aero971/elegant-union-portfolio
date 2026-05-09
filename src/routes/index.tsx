@@ -33,8 +33,8 @@ function Index() {
       <Navbar />
       <Hero />
       <About />
-      <Family />
       <FamilyTree />
+      <Family />
       <Career />
       <Lifestyle />
       <Contact />
