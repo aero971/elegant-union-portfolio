@@ -196,7 +196,7 @@ function PairCard({
   activeId?: string;
 }) {
   return (
-    <div className="flex flex-col sm:inline-flex sm:flex-row items-stretch sm:items-center gap-2 rounded-3xl sm:rounded-full bg-card border border-border p-3 sm:p-2 shadow-soft w-full sm:w-auto max-w-md mx-auto">
+    <div className="flex flex-col items-stretch gap-2 rounded-3xl bg-card border border-border p-3 shadow-soft w-full max-w-sm mx-auto">
       <NodeCard member={left} active={activeId === left.id} onSelect={onSelect} compact />
       <span className="text-gold text-xl text-center sm:px-1 select-none">∞</span>
       <NodeCard member={right} active={activeId === right.id} onSelect={onSelect} compact />
