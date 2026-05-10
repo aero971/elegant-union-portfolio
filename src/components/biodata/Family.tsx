@@ -58,18 +58,18 @@ const members = [
   {
     title: "Younger Sister",
     name: "Shweta Mane",
-    image: mother,
+    image: shweta,
     detail:
-      "Married to Jaydeep Mane. Creative, lively, and full of laughter — the spark that keeps every gathering alive.",
-    tags: ["Creative", "Lively"],
+      "Vice Principal at Yashwant Redekar College of Pharmacy, Nesari. Married to Jaydeep Mane. Creative, lively, and full of laughter.",
+    tags: ["Vice Principal", "Pharmacy", "Lively"],
   },
   {
     title: "Brother-in-law",
     name: "Jaydeep Mane",
-    image: self,
+    image: jaydeep,
     detail:
-      "Husband of Shweta. A dependable, warm-hearted person we are proud to call family.",
-    tags: ["Dependable", "Warm"],
+      "Husband of Shweta. Cloud Engineer at UPS. A dependable, warm-hearted person we are proud to call family.",
+    tags: ["Cloud Engineer", "UPS", "Dependable"],
   },
   {
     title: "Maternal Uncle (Mama)",
