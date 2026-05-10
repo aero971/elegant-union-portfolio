@@ -14,7 +14,8 @@ import { useState } from "react";
 import { Users } from "lucide-react";
 import father from "@/assets/father.jpg";
 import mother from "@/assets/mother.jpg";
-import sister from "@/assets/sister.jpg";
+import sister from "@/assets/rutuja.jpg";
+import ranjit from "@/assets/ranjit.png";
 import self from "@/assets/profile.jpg";
 
 const members = [
@@ -36,19 +37,19 @@ const members = [
   },
   {
     title: "Elder Sister",
-    name: "Rutuja Patil",
+    name: "Dr. Rutuja Patil",
     image: sister,
     detail:
-      "Married to Ranjit Patil. Grounded, warm, and the family's anchor — always the first to listen and the last to judge.",
-    tags: ["Anchor", "Mentor"],
+      "Doctor by profession. Grounded, warm, and the family's anchor — always the first to listen and the last to judge.",
+    tags: ["Doctor", "Anchor", "Mentor"],
   },
   {
     title: "Brother-in-law",
     name: "Ranjit Patil",
-    image: father,
+    image: ranjit,
     detail:
-      "Husband of Rutuja. A thoughtful, kind soul who brought a steady calm into our family circle.",
-    tags: ["Thoughtful", "Steady"],
+      "Professor of Accountancy at Anandibai Raorane College, Vaibhavwadi. A thoughtful, kind soul who brought a steady calm into our family circle.",
+    tags: ["Professor", "Thoughtful", "Steady"],
   },
   {
     title: "Younger Sister",
