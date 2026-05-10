@@ -28,16 +28,16 @@ const members = [
     name: "Ramchandra Patil",
     image: father,
     detail:
-      "Retired School Principal with 35+ years in education. A man of patience, discipline, and quiet wisdom who shaped our values.",
-    tags: ["Educator", "Reader", "Gardener"],
+      "Retired School Principal who dedicated his life to education. A man of patience, discipline, and quiet wisdom who shaped our values.",
+    tags: ["Retired Principal", "Educator", "Mentor"],
   },
   {
     title: "Mother",
     name: "Sangita Patil",
     image: mother,
     detail:
-      "Homemaker and trained Hindustani classical vocalist. The soul of our home — her warmth and music fill every room.",
-    tags: ["Homemaker", "Vocalist", "Cook"],
+      "Homemaker and the backbone of our family. Her warmth, strength, and love hold our home together.",
+    tags: ["Homemaker", "Backbone", "Caring"],
   },
   {
     title: "Elder Sister",
