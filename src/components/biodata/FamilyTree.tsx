@@ -4,7 +4,7 @@ import { SectionHeading } from "./About";
 import father from "@/assets/father.jpg";
 import mother from "@/assets/mother.jpg";
 import sister from "@/assets/rutuja.jpg";
-import ranjitImg from "@/assets/ranjit.png";
+import ranjitImg from "@/assets/ranjit.jpg";
 import shwetaImg from "@/assets/shweta.jpg";
 import jaydeepImg from "@/assets/jaydeep.jpg";
 import self from "@/assets/profile.jpg";

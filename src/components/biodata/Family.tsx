@@ -15,7 +15,7 @@ import { Users } from "lucide-react";
 import father from "@/assets/father.jpg";
 import mother from "@/assets/mother.jpg";
 import sister from "@/assets/rutuja.jpg";
-import ranjit from "@/assets/ranjit.png";
+import ranjit from "@/assets/ranjit.jpg";
 import sandip from "@/assets/sandip.jpg";
 import sangram from "@/assets/sangram.jpg";
 import shweta from "@/assets/shweta.jpg";
