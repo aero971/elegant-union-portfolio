@@ -1,14 +1,14 @@
 import { motion } from "framer-motion";
 import { SectionHeading } from "./About";
-import { Bike, BookOpen, Waves, Film, Mountain, Music, Heart, Sprout } from "lucide-react";
+import { Bike, BookOpen, Waves, Gamepad2, Mountain, Music, Film, Heart, Sprout } from "lucide-react";
 
 const hobbies = [
   { icon: Bike, label: "Cycling" },
   { icon: Waves, label: "Swimming" },
   { icon: Film, label: "Movies" },
   { icon: Mountain, label: "Trekking" },
+  { icon: Gamepad2, label: "Gaming" },
   { icon: Music, label: "Music" },
-  { icon: BookOpen, label: "Reading" },
 ];
 
 const values = [
