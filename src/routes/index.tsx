@@ -11,13 +11,13 @@ import { Contact } from "@/components/biodata/Contact";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Aarav Patil — Marriage Biodata" },
+      { title: "Rushikesh Patil — Marriage Biodata" },
       {
         name: "description",
         content:
-          "An elegant marriage biodata for Aarav Patil — about, family, career and contact.",
+          "An elegant marriage biodata for Rushikesh Patil — about, family, career and contact.",
       },
-      { property: "og:title", content: "Aarav Patil — Marriage Biodata" },
+      { property: "og:title", content: "Rushikesh Patil — Marriage Biodata" },
       {
         property: "og:description",
         content: "Modern, elegant matrimonial biodata.",
