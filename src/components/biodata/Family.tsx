@@ -16,6 +16,8 @@ import father from "@/assets/father.jpg";
 import mother from "@/assets/mother.jpg";
 import sister from "@/assets/rutuja.jpg";
 import ranjit from "@/assets/ranjit.png";
+import sandip from "@/assets/sandip.jpg";
+import sangram from "@/assets/sangram.jpg";
 import self from "@/assets/profile.jpg";
 
 const members = [
@@ -66,6 +68,22 @@ const members = [
     detail:
       "Husband of Shweta. A dependable, warm-hearted person we are proud to call family.",
     tags: ["Dependable", "Warm"],
+  },
+  {
+    title: "Maternal Uncle (Mama)",
+    name: "Sandip Desai",
+    image: sandip,
+    detail:
+      "HR Manager at Indo Count Textiles. Cheerful, supportive, and always full of practical wisdom.",
+    tags: ["HR Manager", "Indo Count", "Mentor"],
+  },
+  {
+    title: "Maternal Uncle (Mama)",
+    name: "Sangram Desai",
+    image: sangram,
+    detail:
+      "Branch Manager at Pat Sanstha. Calm, disciplined, and a steady guiding presence in the family.",
+    tags: ["Branch Manager", "Pat Sanstha", "Guide"],
   },
 ];
 

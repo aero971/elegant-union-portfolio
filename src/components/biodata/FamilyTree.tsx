@@ -3,7 +3,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { SectionHeading } from "./About";
 import father from "@/assets/father.jpg";
 import mother from "@/assets/mother.jpg";
-import sister from "@/assets/sister.jpg";
+import sister from "@/assets/rutuja.jpg";
+import ranjitImg from "@/assets/ranjit.png";
 import self from "@/assets/profile.jpg";
 
 type Member = {
@@ -51,8 +52,8 @@ const childrenRow: Node[] = [
       id: "ranjit",
       name: "Ranjit Patil",
       role: "Brother-in-law",
-      image: father,
-      intro: "Husband of Rutuja. A thoughtful, kind soul and a wonderful addition to our family.",
+      image: ranjitImg,
+      intro: "Husband of Rutuja. Professor of Accountancy at Anandibai Raorane College, Vaibhavwadi. A thoughtful, kind soul and a wonderful addition to our family.",
     },
   },
   {
