@@ -62,7 +62,7 @@ const childrenRow: Node[] = [
     kind: "single",
     member: {
       id: "self",
-      name: "Aarav Patil",
+      name: "Rushikesh Patil",
       role: "Self",
       image: self,
       intro: "Software engineer based in Pune. Curious, grounded, and family-oriented.",

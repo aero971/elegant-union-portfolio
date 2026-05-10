@@ -139,26 +139,13 @@ export function Family() {
                         </div>
                       </div>
                       <span className="block w-12 h-px bg-gold mb-6" />
-                      <ul className="grid sm:grid-cols-2 gap-x-10 gap-y-3">
-                        {[
-                          { surname: "Mane", place: "Peth Vadgoan" },
-                          { surname: "Patil", place: "Kolhapur" },
-                          { surname: "Jadhav", place: "Sangli" },
-                          { surname: "Deshmukh", place: "Satara" },
-                          { surname: "Shinde", place: "Pune" },
-                          { surname: "Pawar", place: "Karad" },
-                          { surname: "Kadam", place: "Ichalkaranji" },
-                          { surname: "More", place: "Miraj" },
-                        ].map((r) => (
+                      <ul className="grid sm:grid-cols-3 gap-4">
+                        {["Desai", "Patil", "Mane"].map((surname) => (
                           <li
-                            key={r.surname + r.place}
-                            className="flex items-baseline justify-between gap-3 py-2 border-b border-dashed border-border/70"
+                            key={surname}
+                            className="rounded-2xl border border-border bg-background/40 px-5 py-4 text-center"
                           >
-                            <span className="font-medium">{r.surname}</span>
-                            <span className="flex-1 mx-2 border-b border-dotted border-gold/30 translate-y-[-4px]" />
-                            <span className="text-sm text-muted-foreground tracking-wide">
-                              {r.place}
-                            </span>
+                            <span className="font-display text-xl">{surname}</span>
                           </li>
                         ))}
                       </ul>
