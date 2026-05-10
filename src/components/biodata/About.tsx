@@ -10,6 +10,8 @@ const details = [
   { label: "Profession", value: "Software Engineer, Lenze Mechatronics (R&D / SDC), Pune" },
   { label: "Location", value: "Pune, India" },
   { label: "Religion", value: "Hindu · 96 Kuli Maratha (Kul: More)" },
+  { label: "Irrigated Land", value: "12 Acres" },
+  { label: "Real Estate Assets", value: "Shiv Park Gargoti — Business Complex situated at Gargoti–Kolhapur Road, spread across 3 Acres" },
 ];
 
 export function About() {
