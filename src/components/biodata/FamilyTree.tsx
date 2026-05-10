@@ -24,7 +24,7 @@ const parents: Member[] = [
     role: "Father",
     image: father,
     intro:
-      "Retired school principal with 35 years in education. A lifelong reader, gardener, and the calm voice of the family.",
+      "Retired School Principal who dedicated his life to education. A man of patience, discipline, and quiet wisdom.",
   },
   {
     id: "mother",
@@ -32,7 +32,7 @@ const parents: Member[] = [
     role: "Mother",
     image: mother,
     intro:
-      "Homemaker and trained Hindustani classical vocalist. Her warmth and music shape every corner of our home.",
+      "Homemaker and the backbone of our family. Her warmth and strength hold our home together.",
   },
 ];
 
