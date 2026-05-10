@@ -44,18 +44,28 @@ export function Contact() {
             />
           </div>
           <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-3 flex-wrap">
               <a
-                href="mailto:hello@example.com"
+                href="mailto:007rushikeshpatil13@gmail.com"
                 className="inline-flex items-center gap-2 text-sm border border-border rounded-full px-4 py-2 hover:border-gold hover:text-gold transition-colors"
               >
                 <Mail className="w-4 h-4" /> Email
               </a>
               <a
-                href="https://wa.me/910000000000"
+                href="https://wa.me/919834471566"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-sm border border-border rounded-full px-4 py-2 hover:border-gold hover:text-gold transition-colors"
               >
                 <MessageCircle className="w-4 h-4" /> WhatsApp
+              </a>
+              <a
+                href="https://www.instagram.com/being_varah_mihir"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm border border-border rounded-full px-4 py-2 hover:border-gold hover:text-gold transition-colors"
+              >
+                <Instagram className="w-4 h-4" /> Instagram
               </a>
             </div>
             <button
