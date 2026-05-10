@@ -5,6 +5,8 @@ import father from "@/assets/father.jpg";
 import mother from "@/assets/mother.jpg";
 import sister from "@/assets/rutuja.jpg";
 import ranjitImg from "@/assets/ranjit.png";
+import shwetaImg from "@/assets/shweta.jpg";
+import jaydeepImg from "@/assets/jaydeep.jpg";
 import self from "@/assets/profile.jpg";
 
 type Member = {
@@ -22,7 +24,7 @@ const parents: Member[] = [
     role: "Father",
     image: father,
     intro:
-      "Retired school principal with 35 years in education. A lifelong reader, gardener, and the calm voice of the family.",
+      "Retired School Principal who dedicated his life to education. A man of patience, discipline, and quiet wisdom.",
   },
   {
     id: "mother",
@@ -30,7 +32,7 @@ const parents: Member[] = [
     role: "Mother",
     image: mother,
     intro:
-      "Homemaker and trained Hindustani classical vocalist. Her warmth and music shape every corner of our home.",
+      "Homemaker and the backbone of our family. Her warmth and strength hold our home together.",
   },
 ];
 
@@ -72,15 +74,15 @@ const childrenRow: Node[] = [
       id: "shweta",
       name: "Shweta Mane",
       role: "Younger Sister",
-      image: mother,
-      intro: "Younger sister, married to Jaydeep Mane. Creative, lively, and full of laughter.",
+      image: shwetaImg,
+      intro: "Younger sister, married to Jaydeep Mane. Vice Principal at Yashwant Redekar College of Pharmacy, Nesari.",
     },
     right: {
       id: "jaydeep",
       name: "Jaydeep Mane",
       role: "Brother-in-law",
-      image: father,
-      intro: "Husband of Shweta. A dependable, warm-hearted person we are proud to call family.",
+      image: jaydeepImg,
+      intro: "Husband of Shweta. Cloud Engineer at UPS. A dependable, warm-hearted person we are proud to call family.",
     },
   },
 ];

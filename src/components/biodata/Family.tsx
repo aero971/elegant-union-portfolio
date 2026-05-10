@@ -18,6 +18,8 @@ import sister from "@/assets/rutuja.jpg";
 import ranjit from "@/assets/ranjit.png";
 import sandip from "@/assets/sandip.jpg";
 import sangram from "@/assets/sangram.jpg";
+import shweta from "@/assets/shweta.jpg";
+import jaydeep from "@/assets/jaydeep.jpg";
 import self from "@/assets/profile.jpg";
 
 const members = [
@@ -26,16 +28,16 @@ const members = [
     name: "Ramchandra Patil",
     image: father,
     detail:
-      "Retired School Principal with 35+ years in education. A man of patience, discipline, and quiet wisdom who shaped our values.",
-    tags: ["Educator", "Reader", "Gardener"],
+      "Retired School Principal who dedicated his life to education. A man of patience, discipline, and quiet wisdom who shaped our values.",
+    tags: ["Retired Principal", "Educator", "Mentor"],
   },
   {
     title: "Mother",
     name: "Sangita Patil",
     image: mother,
     detail:
-      "Homemaker and trained Hindustani classical vocalist. The soul of our home — her warmth and music fill every room.",
-    tags: ["Homemaker", "Vocalist", "Cook"],
+      "Homemaker and the backbone of our family. Her warmth, strength, and love hold our home together.",
+    tags: ["Homemaker", "Backbone", "Caring"],
   },
   {
     title: "Elder Sister",
@@ -56,18 +58,18 @@ const members = [
   {
     title: "Younger Sister",
     name: "Shweta Mane",
-    image: mother,
+    image: shweta,
     detail:
-      "Married to Jaydeep Mane. Creative, lively, and full of laughter — the spark that keeps every gathering alive.",
-    tags: ["Creative", "Lively"],
+      "Vice Principal at Yashwant Redekar College of Pharmacy, Nesari. Married to Jaydeep Mane. Creative, lively, and full of laughter.",
+    tags: ["Vice Principal", "Pharmacy", "Lively"],
   },
   {
     title: "Brother-in-law",
     name: "Jaydeep Mane",
-    image: self,
+    image: jaydeep,
     detail:
-      "Husband of Shweta. A dependable, warm-hearted person we are proud to call family.",
-    tags: ["Dependable", "Warm"],
+      "Husband of Shweta. Cloud Engineer at UPS. A dependable, warm-hearted person we are proud to call family.",
+    tags: ["Cloud Engineer", "UPS", "Dependable"],
   },
   {
     title: "Maternal Uncle (Mama)",
