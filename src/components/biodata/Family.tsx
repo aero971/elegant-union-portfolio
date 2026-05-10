@@ -18,6 +18,8 @@ import sister from "@/assets/rutuja.jpg";
 import ranjit from "@/assets/ranjit.png";
 import sandip from "@/assets/sandip.jpg";
 import sangram from "@/assets/sangram.jpg";
+import shweta from "@/assets/shweta.jpg";
+import jaydeep from "@/assets/jaydeep.jpg";
 import self from "@/assets/profile.jpg";
 
 const members = [
