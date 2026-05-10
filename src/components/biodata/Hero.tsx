@@ -110,7 +110,7 @@ export function Hero() {
             />
           </div>
           <div className="absolute -bottom-4 -left-4 bg-card px-5 py-3 rounded-full shadow-soft border border-border text-xs tracking-wide">
-            <span className="text-gold">●</span> Pune · Est. 1998
+            <span className="text-gold">●</span> Pune · 27
           </div>
         </motion.div>
       </div>
