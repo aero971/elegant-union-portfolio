@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import profile from "@/assets/profile.jpg";
 import bg from "@/assets/hero-bg.jpg";
 
@@ -135,17 +135,20 @@ export function Hero() {
             onMouseEnter={() => setIsPortraitPaused(true)}
             onMouseLeave={() => setIsPortraitPaused(false)}
           >
-            <motion.img
-              key={heroPortraits[activePortrait]}
-              src={heroPortraits[activePortrait]}
-              alt={`Rushikesh Patil — portrait ${activePortrait + 1}`}
-              width={1024}
-              height={1280}
-              className="absolute inset-0 w-full h-full object-cover"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6 }}
-            />
+            <AnimatePresence initial={false}>
+              <motion.img
+                key={heroPortraits[activePortrait]}
+                src={heroPortraits[activePortrait]}
+                alt={`Rushikesh Patil — portrait ${activePortrait + 1}`}
+                width={1024}
+                height={1280}
+                className="absolute inset-0 w-full h-full object-cover"
+                initial={{ opacity: 0, scale: 1.04 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.98 }}
+                transition={{ duration: 0.75, ease: "easeInOut" }}
+              />
+            </AnimatePresence>
             {heroPortraits.length > 1 && (
               <>
                 <button
